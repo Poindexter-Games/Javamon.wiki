@@ -9,12 +9,15 @@
 `setDefaultBlock,<imgnum>,<z>,<type>` Sets the default blocks  
 `setBlock,<x>,<y>,<imgnum>,<z>,<type>` Sets an individual block  
 `setNumTeleports,<#>` Sets the number of teleports in the level, this statement must be included  
-`createLocalTeleport,x,y,toX,toY,dir,zdir` Creates a local (intra-level) teleport  
-`createTeleport,x,y,name,toX,toY,dir,zdir` Creates a teleport to another level  
+`createLocalTeleport,<x>,<y>,<toX>,<toY>,<dir>,<zdir>` Creates a local (intra-level) teleport  
+`createTeleport,<x>,<y>,<name>,<toX>,<toY>,<dir>,<zdir>` Creates a teleport to another level  
 # Javamon Files  
   
 # Parameters  
-`zdir` This is the direction your character will go when they stand on a teleporter. 0 means they will walk onto it normally, 1 means that the player will walk upwards (for teleports located on stairs going up a floor), and -1 means that the player will walk downwards (for teleports located on stairs going down a floor)  
+`<dir>` This is the direction variable. 0 is up. 1 is left. 2 is down. 3 is right.  
+    ` w `` 0 `  
+    `asd``123`  
+`<zdir>` This is the direction your character will go when they stand on a teleporter. 0 means they will walk onto it normally, 1 means that the player will walk upwards (for teleports located on stairs going up a floor), and -1 means that the player will walk downwards (for teleports located on stairs going down a floor)  
 ## Language Codes  
 `en-US` U.S. English  
 `en-GB` G.B. English  
