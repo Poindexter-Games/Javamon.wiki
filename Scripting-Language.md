@@ -6,11 +6,17 @@
 `setName,<LANG_CODE>,<NAME>` Sets the level's name for a certain country, if country does not have a name, it will default to English or whatever is available  
 `setWidth,<width>` Sets the width of the level  
 `setHeight,<height>` Sets the height of the level  
+`setSpawn,<x>,<y>` Sets the spawn point  
+`setSpawnX,<x>` Sets the spawn y  
+`setSpawnY,<y>` Sets the spawn x  
 `setDefaultBlock,<imgnum>,<z>,<type>` Sets the default blocks  
 `setBlock,<x>,<y>,<imgnum>,<z>,<type>` Sets an individual block  
+`setRow,<y>,<imgnum>,<z>,<type>` Sets a row of blocks  
+`setCol,<x>,<imgnum>,<z>,<type>` Sets a column of blocks  
 `setNumTeleports,<#>` Sets the number of teleports in the level, this statement must be included  
-`createLocalTeleport,<x>,<y>,<toX>,<toY>,<dir>,<zdir>` Creates a local (intra-level) teleport  
-`createTeleport,<x>,<y>,<name>,<toX>,<toY>,<dir>,<zdir>` Creates a teleport to another level  
+`addLocalTeleport,<x>,<y>,<toX>,<toY>,<dir>,<zdir>` Creates a local (intra-level) teleport  
+`addTeleport,<x>,<y>,"<name>",<toX>,<toY>,<dir>,<zdir>` Creates a teleport to another level  
+`setNumNPCS,<#>` Sets the number of NPC's  
 # Javamon Files  
   
 # Parameters  
