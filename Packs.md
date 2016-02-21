@@ -9,6 +9,7 @@ The "Packs" folder will be located under the Resources Folder. Then each pack wi
                 +Dock.txt (This is where the game gathers general information about the add-on)  
                 +%name%  
                     +Spritesheet.png  
+                    +NPCs.png  
                     +Level.txt  
                 +Javamon  
                     +%javamon%.txt  
