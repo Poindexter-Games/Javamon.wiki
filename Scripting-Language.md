@@ -30,9 +30,11 @@
 ##Examples
 `addNPC{`  
 `name.en_US=John Smith`  
+`dialogue.ja_JP=山田太郎`  
 `x=0`  
 `y=0`  
 `direction=DOWN`  
 `r=0`  
-`dialogue.en_US=Hello!`  
+`dialogue.en_US=Hello!\nI'm John.`
+`dialogue.ja_JP=こんにちは！\n太郎です。`  
 `}`  
